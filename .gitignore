@@ -1,0 +1,30 @@
+# Local data; keep only the download instructions
+/data/*
+!/data/README.md
+diabetic_data.csv
+IDS_mapping.csv
+
+# Local experiment artifacts and per-encounter predictions
+/artifacts/
+*predictions*.csv
+*.pkl
+*.pickle
+*.joblib
+
+# Keep the subgroup report local because it contains small groups
+/reports/final_test/exploratory_subgroup_errors.csv
+
+# Python environments and caches
+/venv/
+/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+/.vscode/
+.DS_Store

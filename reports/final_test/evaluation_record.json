@@ -1,0 +1,31 @@
+{
+  "model": "logistic_regression",
+  "threshold": 0.19342549652393518,
+  "k_base": 5.0,
+  "prediction_rule": "score >= threshold",
+  "decision_sha256": "d1863e5726fa0d909dc016cf63d0db0630a96aa5654bc352d067cca61367c245",
+  "model_sha256": "36087dd7e1e47e94730d4aaabb6b893a8693addf4bdfcaf8770526b632915b36",
+  "manifest_sha256": "5159b77c7a74d80ba49aa67be24a921c19c5edd78f8bc8078229988f06ee8060",
+  "test_file_sha256_at_evaluation": "065c10fea4d50fae0b9ea731984e62d2c96c7c77499240426e72df401ba48260",
+  "test_rows": 19870,
+  "test_patients": 14038,
+  "test_positives": 2263,
+  "evaluated_at_utc": "2026-12-19T11:29:11.235363+00:00",
+  "model_retrained": false,
+  "threshold_optimized_on_test": false,
+  "individual_predictions_saved": false,
+  "required_test_modules": [
+    {
+      "module": "test_baselines",
+      "passed_tests": 6
+    },
+    {
+      "module": "test_threshold",
+      "passed_tests": 6
+    },
+    {
+      "module": "test_evaluate",
+      "passed_tests": 6
+    }
+  ]
+}

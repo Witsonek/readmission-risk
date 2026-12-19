@@ -1,0 +1,3 @@
+error_type,count,denominator,denominator_meaning,error_rate
+false_positive,1687,17607,actual negative encounters,0.0958141648208099
+false_negative,1743,2263,actual positive encounters,0.7702165267344233
